@@ -66,7 +66,7 @@ export default function Footer() {
             <h3 className="font-bold mb-4 font-['Press_Start_2P'] text-primary text-sm">Connect</h3>
             <ul className="space-y-2">
               <li>
-                <Link href="https://x.com/KunjChandak13" className="hover:text-primary text-lg font-['VT323']">
+                <Link href="https://x.com/VnayAI" className="hover:text-primary text-lg font-['VT323']">
                   X
                 </Link>
               </li>
