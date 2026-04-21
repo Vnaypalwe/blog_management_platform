@@ -71,12 +71,12 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="https://github.com/Kunj05" className="hover:text-primary text-lg font-['VT323']">
+                <Link href="https://github.com/Vnaypalwe" className="hover:text-primary text-lg font-['VT323']">
                   GitHub
                 </Link>
               </li>
               <li>
-                <Link href="https://www.linkedin.com/in/kunj-chandak" className="hover:text-primary text-lg font-['VT323']">
+                <Link href="https://www.linkedin.com/in/vinay-p-350944156/" className="hover:text-primary text-lg font-['VT323']">
                   Linkedln
                 </Link>
               </li>

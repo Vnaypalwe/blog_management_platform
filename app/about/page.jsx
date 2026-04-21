@@ -17,7 +17,7 @@ export default function AboutPage() {
           StackStories is a blog dedicated to exploring the intersections of technology, art, and finance through a unique pixel-inspired lens.
           </p>
           <p className="text-lg mb-4 font-['VT323'] text-xl">
-            Founded in 2025, our mission is to provide insightful, accessible, and engaging content that helps our readers navigate these rapidly evolving fields.
+            Founded in 2026, our mission is to provide insightful, accessible, and engaging content that helps our readers navigate these rapidly evolving fields.
           </p>
           <p className="text-lg font-['VT323'] text-xl">
             Whether you're a tech enthusiast, an aspiring artist, or someone looking to better understand the world of finance, StackStories has something for you.
