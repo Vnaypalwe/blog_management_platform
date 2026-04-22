@@ -10,7 +10,10 @@ const port = process.env.PORT || 5000;
 const supabase = createClient(process.env.SUPABASE_URL, process.env.SUPABASE_API_KEY);
 
 // Middleware
-app.use(cors({origin: 'http://localhost:3000'}));   
+const allowedOrigins = (process.env.CORS_ORIGIN || 'http://localhost:3000')
+  .split(',')
+  .map((s) => s.trim());
+app.use(cors({ origin: allowedOrigins }));
 app.use(express.json());
 
 

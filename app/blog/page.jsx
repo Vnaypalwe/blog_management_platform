@@ -7,6 +7,7 @@ import { Clock } from 'lucide-react';
 import { getAllPosts } from '@/lib/posts';
 import { useEffect, useState } from 'react';
 import axios from "axios"
+import { API_BASE_URL } from '@/lib/api';
 
 export default function BlogPage() {
   const [posts,setPosts]=useState([])
@@ -16,7 +17,7 @@ export default function BlogPage() {
   useEffect(() => {
     const fetchPosts = async () => {
       try {
-        const res = await axios.get(`http://localhost:3001/api/posts`);
+        const res = await axios.get(`${API_BASE_URL}/api/posts`);
         
         if (!res.data.success) {
           throw new Error('Failed to fetch posts');

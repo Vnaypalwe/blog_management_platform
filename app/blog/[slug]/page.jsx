@@ -7,6 +7,7 @@ import Link from 'next/link';
 import axios from 'axios';
 import { useParams } from 'next/navigation';
 import { useEffect, useState } from 'react';
+import { API_BASE_URL } from '@/lib/api';
 
 function removeAngleBracketContent(input) {
   return input.replace(/<[^>]*>/g, '');
@@ -41,7 +42,7 @@ export default function BlogPost() {
   useEffect(() => {
     const fetchPost = async () => {
       try {
-        const res = await axios.get(`http://localhost:3001/api/posts/slug/${params.slug}`, {
+        const res = await axios.get(`${API_BASE_URL}/api/posts/slug/${params.slug}`, {
           headers: {
             'Accept': 'application/json',
             'Content-Type': 'application/json'

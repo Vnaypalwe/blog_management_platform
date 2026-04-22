@@ -10,6 +10,7 @@ import { useEffect, useState } from 'react';
 import axios from 'axios';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
+import { API_BASE_URL } from '@/lib/api';
 
 export default function Home() {
   const [posts, setPosts] = useState([]);
@@ -18,7 +19,7 @@ export default function Home() {
   useEffect(() => {
     const fetchPosts = async () => {
       try {
-        const res = await axios.get("http://localhost:3001/api/posts");
+        const res = await axios.get(`${API_BASE_URL}/api/posts`);
         const posts = res.data.posts;
         setPosts(posts);
       } catch (err) {

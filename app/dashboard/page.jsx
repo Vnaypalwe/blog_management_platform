@@ -9,6 +9,7 @@ import { Clock, Plus } from 'lucide-react';
 import Link from 'next/link';
 import axios from 'axios';
 import { useSession } from 'next-auth/react';
+import { API_BASE_URL } from '@/lib/api';
 
 export default function DashboardBlogs() {
   const [posts, setPosts] = useState([]);
@@ -19,7 +20,7 @@ export default function DashboardBlogs() {
   useEffect(() => {
     const fetchPosts = async () => {
       try {
-        const res = await axios.get('http://localhost:3001/api/posts');
+        const res = await axios.get(`${API_BASE_URL}/api/posts`);
         setPosts(res.data.posts);
       } catch (err) {
         console.error('Failed to fetch posts:', err);

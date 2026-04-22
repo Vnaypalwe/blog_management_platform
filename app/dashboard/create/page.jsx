@@ -9,6 +9,7 @@ import Link from '@tiptap/extension-link';
 import Underline from '@tiptap/extension-underline';
 import { useRouter } from 'next/navigation';
 import { useSession } from 'next-auth/react';
+import { API_BASE_URL } from '@/lib/api';
 
 export default function BlogPost() {
   const initialState = {
@@ -84,7 +85,7 @@ export default function BlogPost() {
     console.log(postData);
     
     try {
-      const res = await axios.post(`http://localhost:3001/api/posts`, postData);
+      const res = await axios.post(`${API_BASE_URL}/api/posts`, postData);
       console.log(res.data);
         
       if (res.data.success) {

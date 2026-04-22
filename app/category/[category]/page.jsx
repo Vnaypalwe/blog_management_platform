@@ -14,6 +14,7 @@ import { notFound } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import axios from 'axios';
 import { useParams } from 'next/navigation'
+import { API_BASE_URL } from '@/lib/api';
 
 export default function CategoryPage() {
   const [posts, setPosts] = useState([]);
@@ -32,7 +33,7 @@ export default function CategoryPage() {
         }
 
         const res = await axios.get(
-          `http://localhost:3001/api/posts/category/${category.toLowerCase()}`
+          `${API_BASE_URL}/api/posts/category/${category.toLowerCase()}`
         );
 console.log(res);
 
